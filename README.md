@@ -2,8 +2,8 @@
 
 A fully-featured Scientific Calculator built with vanilla HTML, CSS, and JavaScript. No frameworks, no dependencies.
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Play%20Now-brightgreen?style=for-the-badge)](https://rakibulislamnayan.github.io/calculator-js)
-[![GitHub](https://img.shields.io/badge/GitHub-Source%20Code-181717?style=for-the-badge&logo=github)](https://github.com/rakibulislamnayan/calculator-js)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Play%20Now-brightgreen?style=for-the-badge)](https://nayanymous.github.io/calculator-js)
+[![GitHub](https://img.shields.io/badge/GitHub-Source%20Code-181717?style=for-the-badge&logo=github)](https://github.com/nayanymous/calculator-js)
 
 ***
 
@@ -27,7 +27,7 @@ A fully-featured Scientific Calculator built with vanilla HTML, CSS, and JavaScr
 
 ## 🚀 Live Demo
 
-👉 [Try it here](https://rakibulislamnayan.github.io/calculator-js)
+👉 [Try it here](https://nayanymous.github.io/calculator-js)
 
 ***
 
@@ -124,7 +124,7 @@ calculator-js/
 ## ▶️ Run Locally
 
 ```bash
-git clone https://github.com/rakibulislamnayan/calculator-js.git
+git clone https://github.com/nayanymous/calculator-js.git
 cd calculator-js
 open index.html
 ```
@@ -136,7 +136,7 @@ open index.html
 1. Push this repo to GitHub
 2. Go to **Settings → Pages**
 3. Set source to `main` branch, `/ (root)`
-4. Live at `https://rakibulislamnayan.github.io/calculator-js`
+4. Live at `https://nayanymous.github.io/calculator-js`
 
 ***
 
@@ -155,6 +155,6 @@ open index.html
 
 ## 📬 Connect
 
-Made by **Md. Rakibul Islam Nayan** · [LinkedIn](https://www.linkedin.com/in/rakibul-islam-nayan/) · [GitHub](https://github.com/rakibulislamnayan)
+Made by **Md. Rakibul Islam Nayan** · [LinkedIn](https://www.linkedin.com/in/rakibul-islam-nayan/) · [GitHub](https://github.com/nayanymous)
 
 > If you like it, please ⭐ star the repo. It means a lot!
